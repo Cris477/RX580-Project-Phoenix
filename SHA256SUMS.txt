@@ -1,0 +1,3 @@
+# SHA-256 of the exact source and recovered readback (ROMs not included)
+b921b739ab2b7a082b93bfa85d585d7c547177ccf0aa451ac52d694b7a0ccae8  Ellesmere.rom
+9007c497977e35d5654c24b749f8e9977b15c2dbaad83ab616bcd9e8a501b968  Phoenix_v1.0.rom
